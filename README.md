@@ -5,7 +5,7 @@ proton-electron transfer step, it returns the limiting potential, the potential-
 
 ```bash
 python che.py 1.60 1.45 1.75 1.12                         # OER: U_L = 1.750 V (step 3), eta = 0.520 V
-python che.py -- -1.12 -1.75 -1.45 -1.60 --direction reduction   # ORR: U_L = 1.120 V (step 1), eta = 0.110 V
+python che.py --direction reduction -- -1.12 -1.75 -1.45 -1.60   # ORR: U_L = 1.120 V (step 1), eta = 0.110 V
 python -m pytest -q                                       # tests
 ```
 
